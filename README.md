@@ -65,6 +65,8 @@ I'm open to **remote full-stack roles worldwide** and select freelance projects.
 
 <img src="assets/ticker.svg" alt="" width="100%" />
 
+<br />
+
 <img src="assets/footer.svg" alt="Let's build something people actually use" width="100%" />
 
 </div>
