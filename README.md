@@ -1,69 +1,68 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Tomahawk64/Tomahawk64/main/banner.png" />
-</p>
+<div align="center">
 
-<h1 align="center">Prince Kushwaha</h1>
-<h3 align="center">Full-Stack Engineer • MERN • AWS • HRMS • LMS • FinTech</h3>
+<img src="assets/header.svg" alt="Prince Kushwaha — Full-Stack Developer" width="100%" />
 
-<p align="center">
-  <a href="https://reddingtonglobal.com">
-    <img src="https://img.shields.io/badge/Website-Reddington%20Global-0A66C2?style=for-the-badge&logo=google-chrome" />
-  </a>
-  <a href="mailto:princekkushwaha@outlook.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-22C55E?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
+<br />
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-prince--kushwaha--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prince-kushwaha-dev)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:princekkushwaha@outlook.com)
+[![Open to work](https://img.shields.io/badge/Open%20to-Remote%20Roles-22c55e?style=for-the-badge&logo=googlemeet&logoColor=white)](mailto:princekkushwaha@outlook.com)
 
-## 🧠 About Me
+<br />
 
-I am a **Full-Stack Engineer** building **high-scale MERN & AWS platforms** used by **100+ real users**.
+<img src="assets/terminal.svg" alt="About Prince Kushwaha, rendered as a terminal session" width="900" />
 
-I specialize in:
+</div>
 
-- 🏢 Business platforms (**HRMS, LMS, CRM, FinTech**)  
-- ⚡ Real-time systems (**WebSockets**)  
-- ☁ Production DevOps (**AWS, Nginx, PM2**)  
+<br />
 
-I don’t build demo apps — I build **live systems used by real businesses**.
+## ⚡ What I do
 
----
+I build and ship **full-stack web products end to end** — from database schema and REST APIs to polished React interfaces and cloud deployment. My work spans business platforms (CRM, HRMS, LMS), fintech flows, marketplaces and booking apps, with real-time features where they matter.
 
-## 🛠 Technology Stack
+- 🧱 **Product engineering** — React front ends, Node.js / Python back ends, SQL and MongoDB data layers
+- ☁️ **Deployment & cloud** — AWS, Docker, Kubernetes, Terraform, Nginx and PM2
+- 🤖 **Cloud & AI solutions** — turning business problems into working, maintainable software
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,mongodb,aws,nginx,js,ts,git,docker,linux" />
-</p>
+<br />
 
----
+## 🚀 Featured work
 
-## 🚀 Live Production Systems
+| Project | What it is | Links |
+| :-- | :-- | :-- |
+| **Lead Management System** | Role-based CRM with real-time updates, used by 100+ people | [Live](https://olivialms.cloud) · [Code](https://github.com/Tomahawk64/lead-management-system) |
+| **Enterprise HRMS** | Attendance, payroll and employee management in one platform | [Live](https://rgstaffhub.reddingtonglobal.com) · [Code](https://github.com/Tomahawk64/HRMS-preversion) |
+| **RG Care Foundation** | Website for an Indian NGO working on education, healthcare and skills — with donate and volunteer flows | [Live](https://rgcare.in) |
+| **Passalk** | Pay-per-minute talk and mentorship marketplace | Deployed freelance project |
+| **Saral Pooja** | Online booking for pooja and religious services | [Code](https://github.com/Tomahawk64/saralpooja) |
+| **Forever Moments** | Luxury wedding photography and cinematography website | [Code](https://github.com/Tomahawk64/forevermoments) |
 
-| Platform | Description | Live |
-|--------|-------------|------|
-| **Lead Management System** | Role-based CRM used by **100+ users** | https://olivialms.cloud |
-| **HRMS Platform** | Attendance, payroll & employee management | https://rgstaffhub.reddingtonglobal.com |
-| **FinTech Debt Platform** | Lead capture & inquiry system | https://rgdebtrelief.com |
-| **Corporate Website** | Reddington Global | https://reddingtonglobal.com |
+<br />
 
----
+## 🛠 Tech stack
 
-## 🏆 Real-World Impact
+<div align="center">
 
-- 🚀 Built **3+ production MERN platforms**
-- ⚡ Created **real-time dashboards with WebSockets**
-- 📉 Reduced monitoring latency by **30%**
-- 🌐 Running **live systems with real business users**
+<img src="assets/stack.svg" alt="Tech stack: React, JavaScript, TypeScript, Node.js, Express, Python, MongoDB, MySQL, AWS, Docker, Kubernetes, Terraform" width="900" />
 
----
+</div>
 
-## 📫 Connect With Me
+<br />
 
-- 📧 princekkushwaha@outlook.com  
-- 🌐 https://reddingtonglobal.com  
-- 📍 Gurugram, India  
+## 🎓 Background
 
----
+**B.Tech in Computer Science & Engineering** — IILM College of Engineering & Technology, Noida (2021–2025). Hands-on with machine learning and data science through an internship, plus certifications in cloud computing, IoT, data analytics and project management.
 
-⭐ *If you're hiring, collaborating, or building something serious — let's talk.*
+<br />
+
+## 📫 Let's work together
+
+I'm open to **remote full-stack roles worldwide** and select freelance projects.
+
+- 💼 LinkedIn — [prince-kushwaha-dev](https://linkedin.com/in/prince-kushwaha-dev)
+- 📧 Email — [princekkushwaha@outlook.com](mailto:princekkushwaha@outlook.com)
+- 📍 New Delhi, India
+
+<br />
+
+<img src="assets/footer.svg" alt="Let's build something people actually use" width="100%" />
