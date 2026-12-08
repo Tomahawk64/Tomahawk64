@@ -18,7 +18,13 @@
 
 <br /><br />
 
-<h2 align="center">⚡ What I do</h2>
+<h2 align="center">At a glance</h2>
+
+<img src="assets/glance.svg" alt="6+ products shipped, 100+ users on the live CRM, 1+ year of full-stack experience in production, 8 certifications" width="900" />
+
+<br /><br />
+
+<h2 align="center">What I do</h2>
 
 <table>
 <tr>
@@ -30,7 +36,7 @@
 
 <br />
 
-<h2 align="center">🚀 Featured work</h2>
+<h2 align="center">Featured work</h2>
 
 <a href="https://olivialms.cloud"><img src="assets/card-lms.svg" width="49%" alt="Lead Management System — olivialms.cloud" /></a>
 <a href="https://rgstaffhub.reddingtonglobal.com"><img src="assets/card-hrms.svg" width="49%" alt="Enterprise HRMS" /></a>
@@ -43,20 +49,25 @@
 
 <br /><br />
 
-<h2 align="center">🪐 Skills galaxy</h2>
+<h2 align="center">Journey</h2>
+
+<img src="assets/journey.svg" alt="Timeline: B.Tech in Computer Science 2021 to 2025, data science internship 2024, full-stack developer 2025 to 2026, now freelance and consulting" width="900" />
+
+<br /><br />
+
+<h2 align="center">Skills</h2>
 
 <img src="assets/orbit.svg" alt="Skills orbiting a full-stack core: React, Node.js, Python, JavaScript, TypeScript, MySQL, MongoDB, AWS, Docker, Kubernetes, Terraform, Nginx" width="900" />
 
 <br /><br />
 
-<h2 align="center">🎓 Background</h2>
+<h2 align="center">Credentials</h2>
 
-**B.Tech in Computer Science & Engineering** — IILM College of Engineering & Technology, Noida (2021–2025)<br />
-Hands-on with machine learning and data science through an internship, plus certifications in cloud computing, IoT, data analytics and project management.
+<img src="assets/credentials.svg" alt="Certifications: Google project management, cloud computing, data science, data analytics with Python, IoT, Industry 4.0, React JS, soft skills" width="900" />
 
-<br />
+<br /><br />
 
-<h2 align="center">📫 Let's work together</h2>
+<h2 align="center">Let's work together</h2>
 
 I'm open to **remote full-stack roles worldwide** and select freelance projects.<br />
 💼 [prince-kushwaha-dev](https://linkedin.com/in/prince-kushwaha-dev) &nbsp;·&nbsp; 📧 [princekkushwaha@outlook.com](mailto:princekkushwaha@outlook.com) &nbsp;·&nbsp; 📍 New Delhi, India
